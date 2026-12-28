@@ -1,0 +1,17 @@
+:root {
+  font-family: "Segoe UI", Arial, sans-serif;
+  background: #0b0b0d;
+  color: #f5f1e8;
+  color-scheme: dark;
+}
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  background: #0b0b0d;
+}
+
+#root {
+  min-height: 100vh;
+}

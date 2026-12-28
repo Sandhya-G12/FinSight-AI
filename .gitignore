@@ -1,0 +1,26 @@
+# Backend
+target/
+*.class
+*.log
+
+# Database credentials
+**/application.properties
+**/application-local.properties
+.env
+.env.*
+
+# Frontend
+node_modules/
+dist/
+
+# IDE files
+.vscode/
+.idea/
+*.iml
+
+# Operating system files
+.DS_Store
+Thumbs.db
+
+# ZIP files
+*.zip
