@@ -78,6 +78,10 @@ Frontend URL: http://localhost:5173
 
 To simplify personal finance management and help users understand their spending habits through financial analytics and intelligent recommendations.
 
+## 📸 Dashboard Preview
+
+![FinSight AI Dashboard](screenshots/dashboard.png)
+
 ## Author
 
 Sandhya G
