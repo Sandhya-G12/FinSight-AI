@@ -1,7 +1,7 @@
 import { useState, useEffect } from "react";
 import "./App.css";
 
-const API = "http://localhost:8081/api";
+const API = import.meta.env.VITE_API_URL || "http://localhost:8081/api";
 
 function getToday() {
   const now = new Date();
